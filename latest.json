@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageType": "stadslass-web-module-zip-v1",
-  "packageVersion": 216,
+  "packageVersion": 217,
   "minHostVersionCode": 40,
   "moduleId": "stadslass.core-mail-sync-reader",
-  "payloadUrl": "https://raw.githubusercontent.com/Gagge007/stadslass-3.0-updates/main/function-package-v216.zip",
-  "payloadSha256": "e49a1f3fa0cc9ddd844bf860f08eed74cc22411011cb30b19c028d38455223d1",
-  "payloadSignature": "KHgn7LCkaUt2SQejNyscIXNI/8MhiIIIOFIW1lyFWC9An8zbyEvYayDK3/mMGeqMlXCHHcegsQz0IXgOx6GsN9l80ZlUN6wqjqLXLA73p1nf8Qk15veNvCCDcvSQ+HLBZaB0UO2dybSMlEJgVumw+o7pR+AX9NgtSm2my1oiYQHqIF7vv6V6wmfBSjE6/ShBAW4CcATt7uTTeZllqXCz36yHYJ79A8MogHZ2Vg623tFJJbM2KwYWeHToxxYKuNdjAqjr34+Ntrr2Qh92Hs3Mn4z2hknlugn89bfqeWtxcdQI8Wgo2EYlOclW8tbDXsydY98aJEQ1+Q8RGaHOpEOmqTrCKHbQbuTu3WB8OhvIxYrGQR6UwNgZcGFz/LkarsfUUd/kH/zvwm2F7m90Uhgh2YnmO5O4mis0TKY8Mk6BeizPQd8w755w6NEVqRWDeZHtt1gJ/XvzbuYaDyZ4sGo063yKa1BZ3Ps3snfT1PreMdUwGNOQnsSm6epId+q1myuj"
+  "payloadUrl": "https://raw.githubusercontent.com/Gagge007/stadslass-3.0-updates/main/function-package-v217.zip",
+  "payloadSha256": "645c57e422043f730c57651c05793adc6e25bb0e627cb6286735fbcf153fa1b8",
+  "payloadSignature": "ejZ3QC4hkl0yfXuziyZcLBU2dMzsUEwXjSeQVDiXX4vjUb2/ATiT9caaTtyL0jN5WW1oWfNwvb77NtSXwop9hZFmCywgvj9wnt61PHbvK2F1HqenJ/ISWxl48IPc8Ym3rqQeQaT3+GInVWtk8x8LQFbxazeVo3uu1zw+osLvdyGWIPGZdRpWza3vM9yTvDQqvx9Oj8BSpbsYNorKOuyqZBYsNZSNQo9QvBpCBedffdQYTfzCFhnX9qDaUzozi5Zn6+b09SCvB4yjf6naleh7JZ30QhWN06GRPlsCPVpNc8L2/4OhQt4ahkh8raNP2H0dpDujFdmZG/MUDjm9uYB5GT7Y26Tk3QO+WQngqRNyn1arRVmqL0ltLAdfgxQQvsDiVRjdizOHQN1BfbEPk7X9emXlhrTR/GkJnHJYSQyEULsb9o0fQT/0bvtF4VSaf/N/58mduiP9GvdeWqqCN5UpbqKsfkNiGEqlx9KjRiASXxMFU/AF/cLHVG7SrXqQxPgQ"
 }
